@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+
+<head>
+     <link rel = "stylesheet" href = "style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pangolin&display=swap" rel="stylesheet">
+
+     
+</head>
+
+
+
+
+<body>
+
+    <div class = "grid-container">
+
+    
+
+       <div class = "opensign">
+             <img src = "opensign.png">
+       </div>
+
+    <div class = "pancakes">
+        <img src = "pancakes.png">
+        <img src = "pancake-1.png">
+        <img src = "pancake-2.png">
+        <button class="pancakebutton">pick!</button>
+    </div>
+
+    <div class = "eggtoast">
+        <img src = "egg.png">
+        <img src = "egg-1.png">
+        <img src = "egg-2.png">
+        <button class = "eggbutton">pick!</button>
+    </div>
+
+    <div class = "waffle">
+        <img src = "waffle.png">
+    </div>
+
+
+
+
+
+    </div>
+
+
+
+
+
+
+  
+
+    
+    
+
+
+</body>
+
+
+
+</html>
+
+<script>
+var pancakes = document.querySelector('.pancakes');
+var button = document.querySelector('.pancakebutton');
+
+button.addEventListener('mouseover', () => {
+    pancakes.classList.toggle('active');
+});
+
+button.addEventListener('mouseleave', () =>{
+    pancakes.classList.remove('active')
+});
+
+var eggtoast = document.querySelector('.eggtoast');
+var button = document.querySelector('.eggbutton');
+
+button.addEventListener('mouseover', () => {
+    eggtoast.classList.toggle('active');
+});
+
+button.addEventListener('mouseleave', () =>{
+    eggtoast.classList.remove('active')
+});
+
+</script>
+
+

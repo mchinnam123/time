@@ -1,0 +1,213 @@
+body{
+
+    background-color: rgb(245, 235, 204);
+    
+}
+
+.grid-container{
+
+    display: grid;
+    max-width: 100%;    
+    min-width: 0;      
+    min-height: 100vh;    
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-rows: repeat(4, minmax(0, 1fr));
+
+
+}   
+ /* open sign */
+.opensign{
+    display: grid;
+    grid-column: 3/4;
+    grid-row: 3/1;
+}
+.opensign img{
+    width: 250px;
+    justify-self: center;
+    animation: swing 2000ms ease-in-out infinite alternate-reverse;
+    transform-origin: top center;
+}
+
+
+@keyframes swing {
+    from {transform: rotate(15deg);}
+    to {transform: rotate(-5deg);}
+}
+
+
+/* pancakes */
+.pancakes{
+    grid-column: 1/2;
+    grid-row: 1/2;
+    z-index: 200;
+}
+.pancakes img{
+    height: 350px;
+    width: 350px;
+    object-fit: cover;   
+    position: absolute;
+    transition: transform 0.3s ease;
+    overflow: visible;
+    
+}
+
+@keyframes pancake {
+    0% {
+        opacity: 1;
+    }
+
+    33.33% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
+.pancakes.active img{
+    transform: translateY(-25px);
+    animation: pancake 3s steps(1) infinite;
+}
+
+.pancakebutton {
+  position: relative;
+  background-color: rgb(0, 194, 222);
+  color: white;
+  width: 100px;
+  height: 50px;
+  border-style: none;
+  font-family: "Pangolin", cursive;
+  font-weight: 400;
+  font-size: larger;
+  border-radius: 5px;
+  opacity: 0;
+  z-index: 100;
+  justify-content: center;
+  transform: translateX(145px) translateY(350px);
+  transition: transform 0.3s ease, opacity 0.5s ease;
+  
+}
+
+
+.pancakes:hover .pancakebutton {
+  opacity: 1;
+  transform: translateX(145px) translateY(300px);
+  
+}
+
+.pancakes img:nth-of-type(2),
+.pancakes img:nth-of-type(3)
+{
+    opacity: 0;
+}
+.pancakes.active img:nth-of-type(1) {
+    animation-delay: 0s;
+}
+.pancakes.active img:nth-of-type(2) {
+    animation-delay: 1s;
+}
+.pancakes.active img:nth-of-type(3){
+    animation-delay: 2s;
+}
+
+
+
+/* eggs */
+.eggtoast{
+    grid-column: 2/3;
+    grid-row: 2/3;
+    z-index: 200;
+    position: relative;
+}
+.eggtoast img{
+    width: 300px;
+    height: 300px;
+    object-fit: cover;   
+    position: absolute; 
+    transition: transform 0.3s ease;
+    overflow: visible;
+   
+}
+
+.eggtoast.active img{
+    transform: translateY(-25px);
+    animation: eggtoast 3s steps(1) infinite;
+}
+
+.eggbutton {
+  background-color: rgb(0, 194, 222);
+  color: white;
+  position: relative;
+  width: 120px;
+  height: 50px;
+  border-style: none;
+  font-family: "Pangolin", cursive;
+  font-weight: 400;
+  font-size: larger;
+  border-radius: 5px;
+  opacity: 0;
+  justify-content: center;
+  transform: translateX(110px);
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.eggtoast:hover .eggbutton {
+  opacity: 1;
+  transform: translateX(110px) translateY(-80px);
+}
+
+.eggtoast img:nth-of-type(2),
+.eggtoast img:nth-of-type(3)
+{
+    opacity: 0;
+}
+.eggtoast.active img:nth-of-type(1) {
+    animation-delay: 0s;
+}
+.eggtoast.active img:nth-of-type(2) {
+    animation-delay: 1s;
+}
+.eggtoast.active img:nth-of-type(3){
+    animation-delay: 2s;
+}
+
+
+
+@keyframes eggtoast {
+    0% {
+        opacity: 1;
+    }
+
+    33.33% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
+
+/* wafflez */
+
+.waffle{
+    grid-column: 4/6;
+    grid-row: 2/4;
+    z-index: 200;
+}
+.waffle img{
+    width: 300px;
+    height: 300px;
+    object-fit: cover;   
+    position: relative; 
+    transition: transform 0.3s ease;
+    overflow: visible;
+   
+}
+
+.waffle:hover img{
+    transform: translateY(-25px);
+}
+
+
+
+
